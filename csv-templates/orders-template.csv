@@ -1,0 +1,3 @@
+timestamp,orderNumber,customerName,customerPhone,customerEmail,shippingAddress,city,paymentMethod,total,status,items,source
+2026-01-15T10:30:00Z,NAW-ABC123,Fatima Al-Rashid,0501234567,fatima@email.com,Al Olaya District Riyadh 12221,Riyadh,COD,338.00,confirmed,NAWAB Nourishing Hair Oil x2 (149 SAR) | NAWAB Argan Oil Shampoo x1 (129 SAR),snapchat
+2026-01-15T11:45:00Z,NAW-DEF456,Noura Al-Saud,0559876543,noura@email.com,Al Rawdah District Jeddah 23431,Jeddah,TAMARA,219.00,pending,NAWAB Hair Growth Serum x1 (219 SAR),tiktok
